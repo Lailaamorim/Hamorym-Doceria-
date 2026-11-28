@@ -1,0 +1,2331 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hamorym | Doces que fazem a vida mais doce</title>
+
+    <meta name="description" content="Hamorym, doceria artesanal. Doces feitos à mão para deixar a vida mais doce.">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- CALDA DE CHOCOLATE NO TOPO -->
+    <div class="calda-chocolate" aria-hidden="true"></div>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+
+        <a href="#inicio" class="logo">
+            <img src="assets/logo-hamorym.png" alt="Logo Hamorym">
+            <span>Hamorym</span>
+        </a>
+
+        <nav class="menu" aria-label="Menu principal">
+            <a href="#cardapio">Cardápio</a>
+            <a href="#pedido">Pedido</a>
+            <a href="#novidades">Novidades</a>
+            <a href="#como-pedir">Como pedir</a>
+        </nav>
+
+    </header>
+
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+
+        <!-- APRESENTAÇÃO E CAPA -->
+        <section class="inicio" id="inicio">
+
+            <p class="subtitulo">
+                Doceria artesanal · feito à mão
+            </p>
+
+            <div class="capa">
+
+                <div class="papel papel-tras" aria-hidden="true"></div>
+                <div class="papel papel-frente" aria-hidden="true"></div>
+
+                <img
+                    class="imagem-capa"
+                    src="assets/capa-hamorym.png"
+                    alt="Hamorym — doces que fazem a vida mais doce"
+                >
+
+                <span class="decoracao-capa decoracao-1" aria-hidden="true">
+                    🍓
+                </span>
+
+                <span class="decoracao-capa decoracao-2" aria-hidden="true">
+                    🍒
+                </span>
+
+            </div>
+
+            <!-- BOTÕES DA PÁGINA INICIAL -->
+            <div class="botoes-inicio">
+
+                <a href="#cardapio" class="botao botao-cardapio" data-icone="morango">
+                    Ver cardápio
+                </a>
+
+                <a href="#pedido" class="botao botao-pedido" data-icone="donut">
+                    Montar meu pedido
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- CARDÁPIO (SEM PREÇOS — ITENS, DISPONIBILIDADE EDITÁVEL E OBSERVAÇÕES/ALERGÊNICOS) -->
+        <section class="cardapio" id="cardapio">
+
+            <div class="titulo-secao">
+
+                <h2 class="titulo-escrita"
+                    data-texto="Nosso cardápio">
+                    Nosso cardápio
+                </h2>
+
+                <p>Conheça nossos doces artesanais, opções e ingredientes.</p>
+
+            </div>
+
+
+            <div class="categorias">
+
+                <!-- CATEGORIA 01 -->
+                <article class="categoria categoria-barras">
+
+                    <span class="categoria-numero">01</span>
+
+                    <h3>Barras recheadas tradicionais</h3>
+
+                    <p>
+                        Brigadeiro, beijinho e ganache.
+                        Chocolates recheados, feitos artesanalmente.
+                    </p>
+
+                    <ul class="lista-cardapio-sabores">
+                        <li data-item-id="barras-tradicionais:Brigadeiro">
+                            <span>Brigadeiro</span>
+                            <span class="status-sabor indisponivel" data-status-badge>Indisponível</span>
+                        </li>
+                        <li data-item-id="barras-tradicionais:Beijinho">
+                            <span>Beijinho</span>
+                            <span class="status-sabor indisponivel" data-status-badge>Indisponível</span>
+                        </li>
+                        <li data-item-id="barras-tradicionais:Ganache">
+                            <span>Ganache</span>
+                            <span class="status-sabor indisponivel" data-status-badge>Indisponível</span>
+                        </li>
+                    </ul>
+
+                    <div class="observacoes-cardapio">
+                        <p>
+                            <strong>Observações:</strong> Disponível em chocolate ao leite ou chocolate amargo.
+                            Contém leite e derivados; pode conter traços de soja e oleaginosas.
+                        </p>
+                    </div>
+
+                    <a href="#barras-tradicionais" class="link-cardapio">
+                        Conhecer produtos →
+                    </a>
+
+                </article>
+
+
+                <!-- CATEGORIA 02 -->
+                <article class="categoria categoria-barras-especiais">
+
+                    <span class="categoria-numero">02</span>
+
+                    <h3>Barras recheadas especiais</h3>
+
+                    <p>
+                        Sabores especiais para quem gosta
+                        de experimentar novas combinações.
+                    </p>
+
+                    <ul class="lista-cardapio-sabores">
+                        <li data-item-id="barras-especiais:Doce de leite com castanha-de-caju tostada">
+                            <span>Doce de leite com castanha-de-caju tostada</span>
+                            <span class="status-sabor indisponivel" data-status-badge>Indisponível</span>
+                        </li>
+                        <li data-item-id="barras-especiais:Paçoca cremosa">
+                            <span>Paçoca cremosa</span>
+                            <span class="status-sabor indisponivel" data-status-badge>Indisponível</span>
+                        </li>
+                        <li data-item-id="barras-especiais:Doce de maçã com canela">
+                            <span>Doce de maçã com canela</span>
+                            <span class="status-sabor indisponivel" data-status-badge>Indisponível</span>
+                        </li>
+                    </ul>
+
+                    <div class="observacoes-cardapio">
+                        <p>
+                            <strong>Observações e alergênicos:</strong> Disponível em chocolate ao leite ou chocolate amargo.
+                            <strong>Atenção alérgicos:</strong> o sabor paçoca cremosa contém <strong>amendoim</strong> e o sabor doce de leite com castanha contém <strong>castanha-de-caju</strong> e derivados de leite.
+                        </p>
+                    </div>
+
+                    <a href="#barras-especiais" class="link-cardapio">
+                        Conhecer produtos →
+                    </a>
+
+                </article>
+
+
+                <!-- CATEGORIA 03 -->
+                <article class="categoria categoria-alfajor">
+
+                    <span class="categoria-numero">03</span>
+
+                    <h3>Alfajores</h3>
+
+                    <p>
+                        Biscoito Maria, recheio cremoso
+                        e cobertura de chocolate.
+                    </p>
+
+                    <ul class="lista-cardapio-sabores">
+                        <li data-item-id="alfajores:Doce de leite">
+                            <span>Doce de leite</span>
+                            <span class="status-sabor disponivel" data-status-badge>Disponível</span>
+                        </li>
+                        <li data-item-id="alfajores:Brigadeiro com granulado">
+                            <span>Brigadeiro com granulado</span>
+                            <span class="status-sabor disponivel" data-status-badge>Disponível</span>
+                        </li>
+                    </ul>
+
+                    <div class="observacoes-cardapio">
+                        <p>
+                            <strong>Observações:</strong> Opção com <strong>chocolate diet</strong> ou <strong>semidesnatado</strong> sob consulta nas observações do pedido. Contém glúten (trigo) e derivados de leite.
+                        </p>
+                    </div>
+
+                    <a href="#alfajores" class="link-cardapio">
+                        Conhecer produtos →
+                    </a>
+
+                </article>
+
+
+                <!-- CATEGORIA 04 -->
+                <article class="categoria categoria-donuts">
+
+                    <span class="categoria-numero">04</span>
+
+                    <h3>Donuts de chocolate e frutas</h3>
+
+                    <p>
+                        Uma combinação deliciosa de chocolate
+                        e frutas frescas selecionadas.
+                    </p>
+
+                    <ul class="lista-cardapio-sabores">
+                        <li data-item-id="donuts-frutas:Todas as frutas">
+                            <span>Todas as frutas (framboesa, kiwi, mirtilo, morango e uva)</span>
+                            <span class="status-sabor disponivel" data-status-badge>Disponível</span>
+                        </li>
+                    </ul>
+
+                    <div class="observacoes-cardapio">
+                        <p>
+                            <strong>Observações:</strong> Composição completa fechada com todas as frutas — não é possível adicionar ou remover nenhuma fruta. Contém glúten e leite.
+                        </p>
+                    </div>
+
+                    <a href="#donuts-frutas" class="link-cardapio">
+                        Conhecer produtos →
+                    </a>
+
+                </article>
+
+
+                <!-- CATEGORIA 05 -->
+                <article class="categoria categoria-donuts-especiais">
+
+                    <span class="categoria-numero">05</span>
+
+                    <h3>Donuts especiais</h3>
+
+                    <p>
+                        Base fixa de uva com possibilidade de adicionar
+                        porções extras das suas frutas favoritas.
+                    </p>
+
+                    <ul class="lista-cardapio-sabores">
+                        <li data-item-id="donuts-especiais:Base de uva + adicionais">
+                            <span>Base de uva + frutas adicionais (morango, uva, kiwi, mirtilo, framboesa)</span>
+                            <span class="status-sabor disponivel" data-status-badge>Disponível</span>
+                        </li>
+                    </ul>
+
+                    <div class="observacoes-cardapio">
+                        <p>
+                            <strong>Observações:</strong> Sempre acompanha uva (não é possível remover frutas). Você pode adicionar quantas porções extras desejar de morango, uva, kiwi, mirtilo ou framboesa. Contém glúten e leite.
+                        </p>
+                    </div>
+
+                    <a href="#donuts-especiais" class="link-cardapio">
+                        Conhecer produtos →
+                    </a>
+
+                </article>
+
+
+                <!-- CATEGORIA 06 -->
+                <article class="categoria categoria-barra-carinho">
+
+                    <div class="topo-card-com-laco">
+                        <span class="categoria-numero">06</span>
+                        <span class="icone-laco-presente" aria-hidden="true">🎀</span>
+                    </div>
+
+                    <h3>Barra Recheada Carinho (Gigante)</h3>
+
+                    <p>
+                        Barras gigantes (~25 × 14 cm) nos sabores tradicionais e especiais,
+                        com opção de embrulho para presente e cartãozinho personalizado.
+                    </p>
+
+                    <ul class="lista-cardapio-sabores">
+                        <li data-item-id="barra-carinho:Disponibilidade geral">
+                            <span>Barra com Carinho (25 × 14 cm)</span>
+                            <span class="status-sabor disponivel" data-status-badge>Disponível</span>
+                        </li>
+                    </ul>
+
+                    <div class="observacoes-cardapio">
+                        <p>
+                            <strong>Observações:</strong> Ideal para presentear ou saborear. Disponível em chocolate ao leite ou amargo, com recheios tradicionais e especiais.
+                        </p>
+                    </div>
+
+                    <a href="#barra-carinho" class="link-cardapio">
+                        Conhecer produtos →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- MONTAR PEDIDO -->
+        <section class="pedido" id="pedido">
+
+            <div class="titulo-secao">
+
+                <h2 class="titulo-escrita"
+                    data-texto="Monte seu pedido">
+                    Monte seu pedido
+                </h2>
+
+                <p>
+                    Escolha seus doces, monte suas caixas
+                    e finalize seu pedido direto pelo site.
+                </p>
+
+            </div>
+
+
+            <!-- INFORMAÇÕES IMPORTANTES -->
+            <div class="informacoes-pedido">
+
+                <p>
+                    <strong>Funcionamento:</strong>
+                    segunda a sexta, das 09h às 18h.
+                </p>
+
+                <p>
+                    <strong>Entregas:</strong>
+                    realizamos somente entregas (não há retirada no local).
+                </p>
+
+                <p>
+                    <strong>Pedido mínimo para entrega:</strong>
+                    acima de R$ 40,00.
+                </p>
+
+                <p>
+                    <strong>Entrega grátis:</strong>
+                    a partir de R$ 65,00, ou para Guará I e Guará II respeitando o pedido mínimo.
+                </p>
+
+                <p>
+                    <strong>Pedido imediato:</strong>
+                    entrega em até 1 hora após a confirmação.
+                </p>
+
+                <p>
+                    <strong>Encomendas:</strong>
+                    fechadas somente mediante sinal de 50% antes e 50% na entrega.
+                </p>
+
+            </div>
+
+
+            <!-- ESCOLHA DO TIPO DE PEDIDO -->
+            <div class="tipo-pedido">
+
+                <h3>Como deseja fazer seu pedido?</h3>
+
+                <div class="opcoes-tipo-pedido">
+
+                    <label class="opcao-tipo-pedido">
+
+                        <input
+                            type="radio"
+                            name="tipo-pedido"
+                            id="pedido-imediato"
+                            value="imediato"
+                            checked
+                        >
+
+                        <span>
+                            <strong>Pedido imediato</strong>
+                            <small>
+                                Entrega no mesmo dia em até 1 hora após o pedido.
+                            </small>
+                        </span>
+
+                    </label>
+
+
+                    <label class="opcao-tipo-pedido">
+
+                        <input
+                            type="radio"
+                            name="tipo-pedido"
+                            id="pedido-encomenda"
+                            value="encomenda"
+                        >
+
+                        <span>
+                            <strong>Encomenda</strong>
+                            <small>
+                                Agende a data e o período (manhã ou tarde). Sinal de 50% para fechar.
+                            </small>
+                        </span>
+
+                    </label>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUTOS -->
+            <div class="produtos" id="produtos">
+
+
+                <!-- ===================================== -->
+                <!-- 01 - BARRAS TRADICIONAIS -->
+                <!-- ===================================== -->
+
+                <article
+                    class="produto produto-barras"
+                    id="barras-tradicionais"
+                    data-produto="barras-tradicionais"
+                >
+
+                    <span class="categoria-numero">01</span>
+
+                    <h3>Barras recheadas tradicionais</h3>
+
+                    <p class="descricao-produto">
+                        Escolha entre nossos recheios tradicionais.
+                    </p>
+
+
+                    <div class="sabores-produto">
+
+                        <h4>Sabores disponíveis</h4>
+
+                        <ul>
+                            <li>Brigadeiro</li>
+                            <li>Beijinho</li>
+                            <li>Ganache</li>
+                        </ul>
+
+                    </div>
+
+
+                    <div class="campo-produto">
+
+                        <label for="chocolate-tradicional">
+                            Tipo de chocolate
+                        </label>
+
+                        <select
+                            id="chocolate-tradicional"
+                            class="tipo-chocolate"
+                        >
+                            <option value="">Selecione</option>
+                            <option value="Chocolate ao leite">Chocolate ao leite</option>
+                            <option value="Chocolate amargo">Chocolate amargo</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="formatos-produto formatos-vertical">
+
+                        <h4>Escolha o formato e a quantidade</h4>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-tradicional"
+                                    value="unidade"
+                                    data-preco="12.75"
+                                >
+                                <span class="preco-tag">Unidade — R$ 12,75</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="unidade">
+                                <label for="qtd-tradicional-unidade">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-tradicional-unidade"
+                                    class="quantidade-formato"
+                                    data-formato="unidade"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-tradicional"
+                                    value="caixa-4"
+                                    data-preco="45.90"
+                                >
+                                <span class="preco-tag">Caixa com 4 — R$ 45,90</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-4">
+                                <label for="qtd-tradicional-caixa-4">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-tradicional-caixa-4"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-4"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-tradicional"
+                                    value="caixa-6"
+                                    data-preco="68.85"
+                                >
+                                <span class="preco-tag">Caixa com 6 — R$ 68,85</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-6">
+                                <label for="qtd-tradicional-caixa-6">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-tradicional-caixa-6"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-6"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="selecao-unidade"
+                        id="sabores-unidade-tradicional"
+                        hidden
+                    >
+
+                        <label for="sabor-unidade-tradicional">
+                            Escolha o sabor da barra
+                        </label>
+
+                        <select
+                            id="sabor-unidade-tradicional"
+                            class="sabor-unidade"
+                        >
+                            <option value="">Selecione o sabor</option>
+                            <option value="Brigadeiro">Brigadeiro</option>
+                            <option value="Beijinho">Beijinho</option>
+                            <option value="Ganache">Ganache</option>
+                        </select>
+
+                    </div>
+
+
+                    <div
+                        class="distribuicao-sabores"
+                        id="distribuicao-tradicional"
+                        hidden
+                    >
+
+                        <h4>Monte sua caixa sortida</h4>
+
+                        <p>
+                            Distribua as barras entre os sabores.
+                            O total acompanha sempre o tamanho da caixa.
+                        </p>
+
+                        <div class="lista-distribuicao"
+                             data-sabores="Brigadeiro,Beijinho,Ganache">
+                        </div>
+
+                        <p class="contador-caixa" aria-live="polite">
+                            Selecione os sabores para completar sua caixa.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="botao botao-adicionar botao-pequeno"
+                        data-adicionar="barras-tradicionais"
+                        data-icone="barra"
+                    >
+                        Adicionar pedido
+                    </button>
+
+                </article>
+
+
+
+                <!-- ===================================== -->
+                <!-- 02 - BARRAS ESPECIAIS -->
+                <!-- ===================================== -->
+
+                <article
+                    class="produto produto-barras-especiais"
+                    id="barras-especiais"
+                    data-produto="barras-especiais"
+                >
+
+                    <span class="categoria-numero">02</span>
+
+                    <h3>Barras recheadas especiais</h3>
+
+                    <p class="descricao-produto">
+                        Recheios especiais preparados com carinho.
+                    </p>
+
+
+                    <div class="sabores-produto">
+
+                        <h4>Sabores disponíveis</h4>
+
+                        <ul>
+                            <li>Doce de leite com castanha-de-caju tostada</li>
+                            <li>Paçoca cremosa</li>
+                            <li>Maçã com canela</li>
+                        </ul>
+
+                    </div>
+
+
+                    <div class="campo-produto">
+
+                        <label for="chocolate-especial">
+                            Tipo de chocolate
+                        </label>
+
+                        <select
+                            id="chocolate-especial"
+                            class="tipo-chocolate"
+                        >
+                            <option value="">Selecione</option>
+                            <option value="Chocolate ao leite">Chocolate ao leite</option>
+                            <option value="Chocolate amargo">Chocolate amargo</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="formatos-produto formatos-vertical">
+
+                        <h4>Escolha o formato e a quantidade</h4>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-especial"
+                                    value="unidade"
+                                    data-preco="15.00"
+                                >
+                                <span class="preco-tag">Unidade — R$ 15,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="unidade">
+                                <label for="qtd-especial-unidade">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-especial-unidade"
+                                    class="quantidade-formato"
+                                    data-formato="unidade"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-especial"
+                                    value="caixa-4"
+                                    data-preco="54.00"
+                                >
+                                <span class="preco-tag">Caixa com 4 — R$ 54,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-4">
+                                <label for="qtd-especial-caixa-4">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-especial-caixa-4"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-4"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-especial"
+                                    value="caixa-6"
+                                    data-preco="81.00"
+                                >
+                                <span class="preco-tag">Caixa com 6 — R$ 81,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-6">
+                                <label for="qtd-especial-caixa-6">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-especial-caixa-6"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-6"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="selecao-unidade"
+                        id="sabores-unidade-especial"
+                        hidden
+                    >
+
+                        <label for="sabor-unidade-especial">
+                            Escolha o sabor da barra
+                        </label>
+
+                        <select
+                            id="sabor-unidade-especial"
+                            class="sabor-unidade"
+                        >
+                            <option value="">Selecione o sabor</option>
+                            <option value="Doce de leite com castanha-de-caju tostada">
+                                Doce de leite com castanha-de-caju tostada
+                            </option>
+                            <option value="Paçoca cremosa">
+                                Paçoca cremosa
+                            </option>
+                            <option value="Maçã com canela">
+                                Maçã com canela
+                            </option>
+                        </select>
+
+                    </div>
+
+
+                    <div
+                        class="distribuicao-sabores"
+                        id="distribuicao-especial"
+                        hidden
+                    >
+
+                        <h4>Monte sua caixa sortida</h4>
+
+                        <p>
+                            Escolha quantas barras deseja de cada sabor.
+                        </p>
+
+                        <div class="lista-distribuicao"
+                             data-sabores="Doce de leite com castanha-de-caju tostada,Paçoca cremosa,Maçã com canela">
+                        </div>
+
+                        <p class="contador-caixa" aria-live="polite">
+                            Selecione os sabores para completar sua caixa.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="botao botao-adicionar botao-pequeno"
+                        data-adicionar="barras-especiais"
+                        data-icone="cereja"
+                    >
+                        Adicionar pedido
+                    </button>
+
+                </article>
+
+
+
+                <!-- ===================================== -->
+                <!-- 03 - ALFAJORES -->
+                <!-- ===================================== -->
+
+                <article
+                    class="produto produto-alfajor"
+                    id="alfajores"
+                    data-produto="alfajores"
+                >
+
+                    <span class="categoria-numero">03</span>
+
+                    <h3>Alfajores</h3>
+
+                    <p class="descricao-produto">
+                        Duas bolachas Maria com recheio cremoso
+                        e cobertura de chocolate.
+                    </p>
+
+
+                    <div class="sabores-produto">
+
+                        <h4>Recheios disponíveis</h4>
+
+                        <ul>
+                            <li>Doce de leite</li>
+                            <li>Brigadeiro com granulado</li>
+                        </ul>
+
+                    </div>
+
+
+                    <div class="campo-produto">
+
+                        <label for="chocolate-alfajor">
+                            Tipo de chocolate
+                        </label>
+
+                        <select
+                            id="chocolate-alfajor"
+                            class="tipo-chocolate"
+                        >
+                            <option value="">Selecione</option>
+                            <option value="Chocolate ao leite">Chocolate ao leite</option>
+                            <option value="Chocolate amargo">Chocolate amargo</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="formatos-produto formatos-vertical">
+
+                        <h4>Escolha o formato e a quantidade</h4>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-alfajor"
+                                    value="unidade"
+                                    data-preco="4.00"
+                                >
+                                <span class="preco-tag">Unidade — R$ 4,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="unidade">
+                                <label for="qtd-alfajor-unidade">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-alfajor-unidade"
+                                    class="quantidade-formato"
+                                    data-formato="unidade"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-alfajor"
+                                    value="caixa-6"
+                                    data-preco="20.00"
+                                >
+                                <span class="preco-tag">Caixa com 6 — R$ 20,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-6">
+                                <label for="qtd-alfajor-caixa-6">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-alfajor-caixa-6"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-6"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-alfajor"
+                                    value="caixa-10"
+                                    data-preco="35.00"
+                                >
+                                <span class="preco-tag">Caixa com 10 — R$ 35,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-10">
+                                <label for="qtd-alfajor-caixa-10">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-alfajor-caixa-10"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-10"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-alfajor"
+                                    value="caixa-20"
+                                    data-preco="65.00"
+                                >
+                                <span class="preco-tag">Caixa com 20 — R$ 65,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-20">
+                                <label for="qtd-alfajor-caixa-20">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-alfajor-caixa-20"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-20"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div
+                        class="selecao-unidade"
+                        id="sabores-unidade-alfajor"
+                        hidden
+                    >
+
+                        <label for="sabor-unidade-alfajor">
+                            Escolha o recheio
+                        </label>
+
+                        <select
+                            id="sabor-unidade-alfajor"
+                            class="sabor-unidade"
+                        >
+                            <option value="">Selecione o recheio</option>
+                            <option value="Doce de leite">
+                                Doce de leite
+                            </option>
+                            <option value="Brigadeiro com granulado">
+                                Brigadeiro com granulado
+                            </option>
+                        </select>
+
+                    </div>
+
+
+                    <div
+                        class="distribuicao-sabores"
+                        id="distribuicao-alfajor"
+                        hidden
+                    >
+
+                        <h4>Monte sua caixa de alfajores</h4>
+
+                        <p>
+                            Escolha quantos alfajores deseja de cada recheio.
+                            A soma acompanha sempre o tamanho da caixa.
+                        </p>
+
+                        <div class="lista-distribuicao"
+                             data-sabores="Doce de leite,Brigadeiro com granulado">
+                        </div>
+
+                        <p class="contador-caixa" aria-live="polite">
+                            Selecione os recheios para completar sua caixa.
+                        </p>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="botao botao-adicionar botao-pequeno"
+                        data-adicionar="alfajores"
+                        data-icone="milkshake"
+                    >
+                        Adicionar pedido
+                    </button>
+
+                </article>
+
+
+
+                <!-- ===================================== -->
+                <!-- 04 - DONUTS COM FRUTAS -->
+                <!-- ===================================== -->
+
+                <article
+                    class="produto produto-donuts"
+                    id="donuts-frutas"
+                    data-produto="donuts-frutas"
+                >
+
+                    <span class="categoria-numero">04</span>
+
+                    <h3>Donuts de chocolate e frutas</h3>
+
+                    <p class="descricao-produto">
+                        Donuts de chocolate completos com todas as frutas.
+                    </p>
+
+
+                    <div class="sabores-produto">
+
+                        <h4>Composição fixa</h4>
+
+                        <ul>
+                            <li>Framboesa</li>
+                            <li>Kiwi</li>
+                            <li>Mirtilo</li>
+                            <li>Morango</li>
+                            <li>Uva</li>
+                        </ul>
+
+                        <p class="aviso-composicao-fixa">
+                            <strong>Todas as frutas:</strong> este doce já vai completo com todas as frutas acima. Não é possível adicionar ou remover nenhuma fruta.
+                        </p>
+
+                    </div>
+
+
+                    <div class="campo-produto">
+
+                        <label for="chocolate-donuts-frutas">
+                            Tipo de chocolate
+                        </label>
+
+                        <select
+                            id="chocolate-donuts-frutas"
+                            class="tipo-chocolate"
+                        >
+                            <option value="">Selecione</option>
+                            <option value="Chocolate ao leite">Chocolate ao leite</option>
+                            <option value="Chocolate amargo">Chocolate amargo</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="formatos-produto formatos-vertical">
+
+                        <h4>Escolha o formato e a quantidade</h4>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-donuts"
+                                    value="unidade"
+                                    data-preco="10.25"
+                                >
+                                <span class="preco-tag">Unidade — R$ 10,25</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="unidade">
+                                <label for="qtd-donuts-unidade">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-donuts-unidade"
+                                    class="quantidade-formato"
+                                    data-formato="unidade"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-donuts"
+                                    value="caixa-6"
+                                    data-preco="69.90"
+                                >
+                                <span class="preco-tag">Caixa com 6 — R$ 69,90</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-6">
+                                <label for="qtd-donuts-caixa-6">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-donuts-caixa-6"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-6"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-donuts"
+                                    value="caixa-12"
+                                    data-preco="79.11"
+                                >
+                                <span class="preco-tag">Caixa com 12 — R$ 79,11</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-12">
+                                <label for="qtd-donuts-caixa-12">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-donuts-caixa-12"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-12"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="botao botao-adicionar botao-pequeno"
+                        data-adicionar="donuts-frutas"
+                        data-icone="mirtilo"
+                    >
+                        Adicionar pedido
+                    </button>
+
+                </article>
+
+
+
+                <!-- ===================================== -->
+                <!-- 05 - DONUTS ESPECIAIS -->
+                <!-- ===================================== -->
+
+                <article
+                    class="produto produto-donuts-especiais"
+                    id="donuts-especiais"
+                    data-produto="donuts-especiais"
+                >
+
+                    <span class="categoria-numero">05</span>
+
+                    <h3>Donuts especiais</h3>
+
+                    <p class="descricao-produto">
+                        Sempre acompanha uva como base (não removível) e você pode adicionar porções extras das frutas que quiser.
+                    </p>
+
+
+                    <div class="sabores-produto">
+
+                        <h4>Base fixa incluída</h4>
+
+                        <ul>
+                            <li>Uva (sempre incluída — não pode ser removida)</li>
+                        </ul>
+
+                    </div>
+
+
+                    <div class="campo-produto">
+
+                        <label for="chocolate-donuts-especiais">
+                            Tipo de chocolate
+                        </label>
+
+                        <select
+                            id="chocolate-donuts-especiais"
+                            class="tipo-chocolate"
+                        >
+                            <option value="">Selecione</option>
+                            <option value="Chocolate ao leite">Chocolate ao leite</option>
+                            <option value="Chocolate amargo">Chocolate amargo</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-adicionais-frutas" id="bloco-adicionais-frutas">
+
+                        <button
+                            type="button"
+                            class="botao botao-pequeno botao-adicionar-frutas"
+                            id="btn-abrir-frutas-especiais"
+                            aria-expanded="false"
+                            aria-controls="menu-frutas-especiais"
+                        >
+                            + Adicionar frutas
+                        </button>
+
+                        <div
+                            class="menu-frutas-especiais"
+                            id="menu-frutas-especiais"
+                            hidden
+                        >
+
+                            <h4>Escolha as porções extras de frutas</h4>
+
+                            <p class="instrucao-frutas">
+                                Adicione quantas porções desejar. Cada porção multiplica o valor da fruta escolhida (não é possível remover uva).
+                            </p>
+
+                            <div class="lista-frutas-adicionais">
+
+                                <div class="item-fruta-adicional" data-fruta="Morango" data-preco="4.00">
+                                    <span class="nome-fruta">Morango <strong>(+ R$ 4,00 / porção)</strong></span>
+                                    <div class="controle-porcao-fruta">
+                                        <button type="button" class="btn-diminuir-fruta" aria-label="Remover porção de morango">−</button>
+                                        <input type="number" class="qtd-fruta-extra" data-fruta="Morango" data-preco="4.00" min="0" value="0" readonly>
+                                        <button type="button" class="btn-aumentar-fruta" aria-label="Adicionar porção de morango">+</button>
+                                    </div>
+                                </div>
+
+                                <div class="item-fruta-adicional" data-fruta="Uva" data-preco="5.00">
+                                    <span class="nome-fruta">Uva <strong>(+ R$ 5,00 / porção)</strong></span>
+                                    <div class="controle-porcao-fruta">
+                                        <button type="button" class="btn-diminuir-fruta" aria-label="Remover porção de uva">−</button>
+                                        <input type="number" class="qtd-fruta-extra" data-fruta="Uva" data-preco="5.00" min="0" value="0" readonly>
+                                        <button type="button" class="btn-aumentar-fruta" aria-label="Adicionar porção de uva">+</button>
+                                    </div>
+                                </div>
+
+                                <div class="item-fruta-adicional" data-fruta="Kiwi" data-preco="7.00">
+                                    <span class="nome-fruta">Kiwi <strong>(+ R$ 7,00 / porção)</strong></span>
+                                    <div class="controle-porcao-fruta">
+                                        <button type="button" class="btn-diminuir-fruta" aria-label="Remover porção de kiwi">−</button>
+                                        <input type="number" class="qtd-fruta-extra" data-fruta="Kiwi" data-preco="7.00" min="0" value="0" readonly>
+                                        <button type="button" class="btn-aumentar-fruta" aria-label="Adicionar porção de kiwi">+</button>
+                                    </div>
+                                </div>
+
+                                <div class="item-fruta-adicional" data-fruta="Mirtilo" data-preco="8.00">
+                                    <span class="nome-fruta">Mirtilo <strong>(+ R$ 8,00 / porção)</strong></span>
+                                    <div class="controle-porcao-fruta">
+                                        <button type="button" class="btn-diminuir-fruta" aria-label="Remover porção de mirtilo">−</button>
+                                        <input type="number" class="qtd-fruta-extra" data-fruta="Mirtilo" data-preco="8.00" min="0" value="0" readonly>
+                                        <button type="button" class="btn-aumentar-fruta" aria-label="Adicionar porção de mirtilo">+</button>
+                                    </div>
+                                </div>
+
+                                <div class="item-fruta-adicional" data-fruta="Framboesa" data-preco="10.00">
+                                    <span class="nome-fruta">Framboesa <strong>(+ R$ 10,00 / porção)</strong></span>
+                                    <div class="controle-porcao-fruta">
+                                        <button type="button" class="btn-diminuir-fruta" aria-label="Remover porção de framboesa">−</button>
+                                        <input type="number" class="qtd-fruta-extra" data-fruta="Framboesa" data-preco="10.00" min="0" value="0" readonly>
+                                        <button type="button" class="btn-aumentar-fruta" aria-label="Adicionar porção de framboesa">+</button>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <p class="resumo-adicionais-frutas" id="resumo-adicionais-frutas">
+                                Adicionais selecionados: nenhum (R$ 0,00)
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="formatos-produto formatos-vertical">
+
+                        <h4>Escolha o formato e a quantidade</h4>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-donuts-especiais"
+                                    value="unidade"
+                                    data-preco="11.75"
+                                >
+                                <span class="preco-tag">Unidade — R$ 11,75</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="unidade">
+                                <label for="qtd-donuts-especiais-unidade">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-donuts-especiais-unidade"
+                                    class="quantidade-formato"
+                                    data-formato="unidade"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-donuts-especiais"
+                                    value="caixa-6"
+                                    data-preco="72.00"
+                                >
+                                <span class="preco-tag">Caixa com 6 — R$ 72,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-6">
+                                <label for="qtd-donuts-especiais-caixa-6">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-donuts-especiais-caixa-6"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-6"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-donuts-especiais"
+                                    value="caixa-12"
+                                    data-preco="81.48"
+                                >
+                                <span class="preco-tag">Caixa com 12 — R$ 81,48</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-12">
+                                <label for="qtd-donuts-especiais-caixa-12">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-donuts-especiais-caixa-12"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-12"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="botao botao-adicionar botao-pequeno"
+                        data-adicionar="donuts-especiais"
+                        data-icone="morango"
+                    >
+                        Adicionar pedido
+                    </button>
+
+                </article>
+
+
+
+                <!-- ===================================== -->
+                <!-- 06 - BARRA COM CARINHO (BARRAS GIGANTES 25x14 cm / PRESENTE) -->
+                <!-- ===================================== -->
+
+                <article
+                    class="produto produto-barra-carinho"
+                    id="barra-carinho"
+                    data-produto="barra-carinho"
+                >
+
+                    <div class="topo-card-com-laco">
+                        <span class="categoria-numero">06</span>
+                        <span class="status-sabor disponivel" id="badge-status-barra-carinho">Disponível</span>
+                        <span class="desenho-laco-gigante" aria-hidden="true">🎀</span>
+                    </div>
+
+                    <h3>Barra com Carinho</h3>
+
+                    <p class="descricao-produto">
+                        Barras gigantes artesanais (~25 × 14 cm) nos sabores tradicionais e especiais — perfeitas para presentear ou saborear.
+                    </p>
+
+
+                    <div class="sabores-produto">
+
+                        <h4>Sabores tradicionais</h4>
+                        <ul>
+                            <li>Brigadeiro</li>
+                            <li>Beijinho</li>
+                            <li>Ganache</li>
+                        </ul>
+
+                        <h4 style="margin-top: 8px;">Sabores especiais</h4>
+                        <ul>
+                            <li>Doce de leite com castanha-de-caju tostada</li>
+                            <li>Paçoca cremosa</li>
+                            <li>Maçã com canela</li>
+                        </ul>
+
+                    </div>
+
+
+                    <div class="campo-produto">
+
+                        <label for="chocolate-barra-carinho">
+                            Tipo de chocolate
+                        </label>
+
+                        <select
+                            id="chocolate-barra-carinho"
+                            class="tipo-chocolate"
+                        >
+                            <option value="">Selecione</option>
+                            <option value="Chocolate ao leite">Chocolate ao leite</option>
+                            <option value="Chocolate amargo">Chocolate amargo</option>
+                        </select>
+
+                    </div>
+
+
+                    <div class="campo-produto">
+
+                        <label for="sabor-barra-carinho">
+                            Escolha o sabor da Barra com Carinho
+                        </label>
+
+                        <select
+                            id="sabor-barra-carinho"
+                            class="sabor-unidade"
+                        >
+                            <option value="">Selecione o sabor</option>
+                            <optgroup label="Sabores tradicionais">
+                                <option value="Brigadeiro (Tradicional)">Brigadeiro</option>
+                                <option value="Beijinho (Tradicional)">Beijinho</option>
+                                <option value="Ganache (Tradicional)">Ganache</option>
+                            </optgroup>
+                            <optgroup label="Sabores especiais">
+                                <option value="Doce de leite com castanha-de-caju tostada (Especial)">Doce de leite com castanha-de-caju tostada</option>
+                                <option value="Paçoca cremosa (Especial)">Paçoca cremosa</option>
+                                <option value="Maçã com canela (Especial)">Maçã com canela</option>
+                            </optgroup>
+                        </select>
+
+                    </div>
+
+
+                    <div class="formatos-produto formatos-vertical">
+
+                        <h4>Escolha o formato e a quantidade</h4>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-barra-carinho"
+                                    value="unidade"
+                                    data-preco="35.00"
+                                >
+                                <span class="preco-tag">Unidade Gigante — R$ 35,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="unidade">
+                                <label for="qtd-carinho-unidade">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-carinho-unidade"
+                                    class="quantidade-formato"
+                                    data-formato="unidade"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                        <div class="linha-formato-qtd">
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="formato-barra-carinho"
+                                    value="caixa-4"
+                                    data-preco="125.00"
+                                >
+                                <span class="preco-tag">Caixa presente com 4 — R$ 125,00</span>
+                            </label>
+                            <div class="controle-qtd-lateral" data-formato-alvo="caixa-4">
+                                <label for="qtd-carinho-caixa-4">Qtd:</label>
+                                <button type="button" class="btn-qtd-frente" data-acao="menos" aria-label="Diminuir quantidade">−</button>
+                                <input
+                                    type="number"
+                                    id="qtd-carinho-caixa-4"
+                                    class="quantidade-formato"
+                                    data-formato="caixa-4"
+                                    min="1"
+                                    value="1"
+                                >
+                                <button type="button" class="btn-qtd-frente" data-acao="mais" aria-label="Aumentar quantidade">+</button>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <!-- OPÇÃO EMBRULHAR PARA PRESENTE + CARTÃOZINHO PERSONALIZADO -->
+                    <div class="bloco-presente-carinho">
+
+                        <h4>🎁 Embrulhe para presente e cartãozinho</h4>
+
+                        <p class="descricao-produto">
+                            Deseja embrulhar para presente?
+                        </p>
+
+                        <div class="opcoes-presente-radio">
+                            <label class="opcao-checkbox">
+                                <input
+                                    type="radio"
+                                    name="embrulho-presente"
+                                    id="presente-nao"
+                                    value="nao"
+                                    checked
+                                >
+                                <span>Não</span>
+                            </label>
+
+                            <label class="opcao-checkbox">
+                                <input
+                                    type="radio"
+                                    name="embrulho-presente"
+                                    id="presente-sim"
+                                    value="sim"
+                                >
+                                <span>Sim, para presente!</span>
+                            </label>
+                        </div>
+
+                        <div class="campo-cartao-presente" id="campo-cartao-presente" hidden>
+                            <label for="texto-cartao-presente">
+                                Personalize o cartão para entrega (o que vai escrito no cartãozinho)
+                            </label>
+                            <textarea
+                                id="texto-cartao-presente"
+                                rows="3"
+                                placeholder="Escreva aqui a mensagem carinhosa que irá no cartãozinho..."
+                            ></textarea>
+                        </div>
+
+                    </div>
+
+
+                    <button
+                        type="button"
+                        class="botao botao-adicionar botao-pequeno"
+                        id="btn-adicionar-barra-carinho"
+                        data-adicionar="barra-carinho"
+                        data-icone="barra"
+                    >
+                        Adicionar pedido
+                    </button>
+
+                </article>
+
+            </div>
+
+
+            <!-- ===================================== -->
+            <!-- CARRINHO (CENTRADO NO MEIO DA PÁGINA) -->
+            <!-- ===================================== -->
+
+            <div class="carrinho" id="carrinho">
+
+                <div class="carrinho-cabecalho">
+
+                    <h3 class="titulo-escrita"
+                        data-texto="Seu pedido">
+                        Seu pedido
+                    </h3>
+
+                </div>
+
+
+                <div class="itens-carrinho" id="itens-carrinho">
+
+                    <p class="carrinho-vazio">
+                        Seu pedido ainda está vazio.
+                    </p>
+
+                    <p>
+                        Escolha seus docinhos acima para começar.
+                    </p>
+
+                </div>
+
+
+                <div class="resumo-valores">
+
+                    <div class="linha-valor">
+                        <span>Subtotal:</span>
+                        <span id="subtotal-pedido">R$ 0,00</span>
+                    </div>
+
+                    <div class="linha-valor">
+                        <span>Entrega:</span>
+                        <span id="frete-pedido">A calcular</span>
+                    </div>
+
+                    <div class="total">
+
+                        <span>Total do pedido:</span>
+
+                        <span id="total-pedido">
+                            R$ 0,00
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- ===================================== -->
+            <!-- DADOS DO CLIENTE (IMEDIATO X ENCOMENDA) -->
+            <!-- ===================================== -->
+
+            <div class="dados-cliente" id="dados-cliente" hidden>
+
+                <h3>Seus dados</h3>
+
+                <p>
+                    Preencha as informações para finalizar seu pedido e realizar o pagamento.
+                </p>
+
+
+                <!-- AVISO DE ENCOMENDA NO TOPO -->
+                <div class="aviso-encomenda" id="aviso-encomenda" hidden>
+
+                    <p>
+                        <strong>Atenção:</strong> As encomendas só são fechadas mediante pagamento de
+                        <strong>50% antes</strong> e os outros <strong>50% depois, na entrega</strong>.
+                    </p>
+
+                </div>
+
+
+                <!-- PREVISÃO DE ENTREGA IMEDIATA -->
+                <div class="aviso-entrega-imediata" id="aviso-entrega-imediata">
+
+                    <p>
+                        <strong>Previsão de entrega:</strong> até <strong>1 hora</strong> após a confirmação do pedido (entrega hoje).
+                    </p>
+
+                </div>
+
+
+                <!-- NOME -->
+                <div class="campo-formulario" id="campo-nome-cliente">
+
+                    <label for="nome-cliente">Seu nome</label>
+
+                    <input
+                        type="text"
+                        id="nome-cliente"
+                        name="nome"
+                        placeholder="Digite seu nome completo"
+                        autocomplete="name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- TELEFONE -->
+                <div class="campo-formulario" id="campo-telefone-cliente">
+
+                    <label for="telefone-cliente">Telefone (WhatsApp)</label>
+
+                    <input
+                        type="tel"
+                        id="telefone-cliente"
+                        name="telefone"
+                        placeholder="(61) 99999-9999"
+                        autocomplete="tel"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- BAIRRO (FRETE VIA SUPABASE) -->
+                <div class="campo-formulario" id="campo-regiao-entrega">
+
+                    <label for="regiao-entrega">
+                        Bairro de entrega (para cálculo do frete)
+                    </label>
+
+                    <select
+                        id="regiao-entrega"
+                        name="regiao"
+                        required
+                    >
+                        <option value="" data-frete="0">Selecione seu bairro</option>
+                        <option value="Guará" data-frete="0">Guará (Grátis)</option>
+                        <option value="Guará I" data-frete="0">Guará I (Grátis)</option>
+                        <option value="Guará II" data-frete="0">Guará II (Grátis)</option>
+                        <option value="Águas Claras" data-frete="10.00">Águas Claras — R$ 10,00</option>
+                        <option value="Taguatinga" data-frete="12.00">Taguatinga — R$ 12,00</option>
+                        <option value="Taguatinga Sul" data-frete="12.00">Taguatinga Sul — R$ 12,00</option>
+                        <option value="Taguatinga Norte" data-frete="14.00">Taguatinga Norte — R$ 14,00</option>
+                    </select>
+
+                </div>
+
+
+                <!-- ENDEREÇO COMPLETO COM CEP -->
+                <div class="campo-formulario" id="campo-endereco-entrega">
+
+                    <label for="endereco-entrega">
+                        Endereço completo com CEP
+                    </label>
+
+                    <textarea
+                        id="endereco-entrega"
+                        name="endereco"
+                        placeholder="CEP, rua/quadra, conjunto, número, complemento e ponto de referência"
+                        rows="3"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <!-- CPF (OPCIONAL NO IMEDIATO | OBRIGATÓRIO NA ENCOMENDA) -->
+                <div class="campo-formulario" id="campo-cpf-cliente">
+
+                    <div id="opcoes-cpf-imediato">
+                        <label class="opcao-checkbox">
+                            <input
+                                type="checkbox"
+                                id="quer-cpf-nota"
+                                name="quer-cpf-nota"
+                            >
+                            <span>Desejo CPF na nota e/ou cadastro para descontos e promoções</span>
+                        </label>
+                    </div>
+
+                    <div id="grupo-input-cpf" hidden>
+                        <label for="cpf-cliente" id="label-cpf-cliente">
+                            CPF
+                        </label>
+
+                        <input
+                            type="text"
+                            id="cpf-cliente"
+                            name="cpf"
+                            placeholder="000.000.000-00"
+                            maxlength="14"
+                            inputmode="numeric"
+                        >
+                    </div>
+
+                </div>
+
+
+                <!-- DATA DA ENCOMENDA -->
+                <div
+                    class="campo-formulario"
+                    id="campo-data-encomenda"
+                    hidden
+                >
+
+                    <label for="data-encomenda">
+                        Data da encomenda (data de entrega)
+                    </label>
+
+                    <input
+                        type="date"
+                        id="data-encomenda"
+                        name="data-encomenda"
+                    >
+
+                </div>
+
+
+                <!-- PERÍODO DESEJADO PARA ENTREGAR -->
+                <div
+                    class="campo-formulario"
+                    id="campo-periodo-encomenda"
+                    hidden
+                >
+
+                    <label for="periodo-encomenda">
+                        Período desejado para entregar
+                    </label>
+
+                    <select id="periodo-encomenda">
+                        <option value="">Selecione</option>
+                        <option value="Manhã">Manhã</option>
+                        <option value="Tarde">Tarde</option>
+                    </select>
+
+                </div>
+
+
+                <!-- PAGAMENTO INTEGRADO (INFINITEPAY CHECKOUT API) -->
+                <div class="campo-formulario" id="campo-forma-pagamento">
+
+                    <label for="forma-pagamento">
+                        Forma de pagamento (Checkout InfinitePay)
+                    </label>
+
+                    <select
+                        id="forma-pagamento"
+                        name="pagamento"
+                        required
+                    >
+                        <option value="">Selecione</option>
+                        <option value="Pix">Pix (aprovação imediata na página)</option>
+                        <option value="Cartão de Crédito">Cartão de Crédito (direto na página)</option>
+                        <option value="Cartão de Débito">Cartão de Débito (direto na página)</option>
+                    </select>
+
+                    <small class="info-checkout-seguro">
+                        Pagamento processado com segurança diretamente na página via InfinitePay.
+                    </small>
+
+                </div>
+
+
+                <!-- OBSERVAÇÕES -->
+                <div class="campo-formulario" id="campo-observacoes">
+
+                    <label for="observacoes-pedido">
+                        Observações
+                    </label>
+
+                    <textarea
+                        id="observacoes-pedido"
+                        name="observacoes"
+                        placeholder="Ex.: alfajor com chocolate diet ou semidesnatado, recado no cartão, etc."
+                        rows="3"
+                    ></textarea>
+
+                </div>
+
+
+                <!-- FRASE ANTES DO ENVIO -->
+                <p
+                    class="frase-pedido"
+                    id="frase-pedido"
+                    data-frases='[
+                        "Um docinho pode transformar o seu dia.",
+                        "Feito com carinho para adoçar cada momento seu.",
+                        "Cada mordida guarda um pedacinho de afeto.",
+                        "Pequenos detalhes doces que deixam tudo mais leve.",
+                        "Seu pedido está quase pronto para adoçar o seu dia!"
+                    ]'
+                >
+                    Um docinho pode transformar o seu dia.
+                </p>
+
+
+                <!-- BOTÃO DE FINALIZAÇÃO E PAGAMENTO -->
+                <button
+                    type="button"
+                    class="botao botao-finalizar botao-pequeno"
+                    id="finalizar-pedido"
+                    data-icone="barra"
+                >
+                    Finalizar e pagar pedido
+                </button>
+
+                <p class="aviso-finalizacao">
+                    Após confirmar o pagamento na página, seu pedido e o comprovante são enviados automaticamente para a doceria e o cronômetro/acompanhamento é iniciado.
+                </p>
+
+            </div>
+
+
+            <!-- ===================================== -->
+            <!-- CRONÔMETRO DE 1 HORA (PEDIDO IMEDIATO CONFIRMADO) -->
+            <!-- ===================================== -->
+
+            <div class="painel-cronometro-entrega" id="painel-cronometro-entrega" hidden>
+
+                <h3>Pedido confirmado! Previsão de entrega em 1 hora</h3>
+
+                <p>
+                    Estamos preparando seus docinhos com carinho. Tempo restante estimado:
+                </p>
+
+                <div class="relogio-cronometro" id="relogio-cronometro" aria-live="polite">
+                    01:00:00
+                </div>
+
+                <p class="horario-limite-entrega" id="horario-limite-entrega"></p>
+
+            </div>
+
+        </section>
+
+
+        <!-- ===================================== -->
+        <!-- ABA DE NOVIDADES (DATAS ESPECIAIS: NATAL, ANO NOVO, PÁSCOA...) -->
+        <!-- ===================================== -->
+
+        <section class="secao-novidades" id="novidades">
+
+            <div class="titulo-secao">
+
+                <h2 class="titulo-escrita"
+                    data-texto="Novidades especiais">
+                    Novidades especiais
+                </h2>
+
+                <p>Edições limitadas e sabores comemorativos da Hamorym.</p>
+
+            </div>
+
+            <div class="balao-novidades" id="balao-novidades">
+                <!-- Preenchido dinamicamente pelo JS: mostra "Aguarde para novas novidades" ou a data comemorativa ativa -->
+                <p class="novidades-vazio">✨ Aguarde para novas novidades! ✨</p>
+            </div>
+
+        </section>
+
+
+
+        <!-- COMO PEDIR -->
+        <section class="como-pedir" id="como-pedir">
+
+            <div class="titulo-secao">
+
+                <h2 class="titulo-escrita"
+                    data-texto="Como encomendar">
+                    Como encomendar
+                </h2>
+
+                <p>
+                    É simples escolher suas delícias.
+                </p>
+
+            </div>
+
+
+            <div class="etapas">
+
+                <article class="etapa">
+
+                    <span class="numero-etapa">01</span>
+
+                    <h3>Escolha</h3>
+
+                    <p>
+                        Conheça o cardápio, ingredientes e observações dos nossos doces.
+                    </p>
+
+                </article>
+
+
+                <article class="etapa">
+
+                    <span class="numero-etapa">02</span>
+
+                    <h3>Monte seu pedido</h3>
+
+                    <p>
+                        Selecione os formatos, quantidades ao lado, tipo de chocolate e frutas adicionais.
+                    </p>
+
+                </article>
+
+
+                <article class="etapa">
+
+                    <span class="numero-etapa">03</span>
+
+                    <h3>Pague no site</h3>
+
+                    <p>
+                        Informe seu endereço com CEP, bairro e pague via Pix ou cartão direto na página.
+                    </p>
+
+                </article>
+
+
+                <article class="etapa">
+
+                    <span class="numero-etapa">04</span>
+
+                    <h3>Acompanhe</h3>
+
+                    <p>
+                        O resumo vai automaticamente para nossa equipe e você pode falar conosco pelo chat do site.
+                    </p>
+
+                </article>
+
+            </div>
+
+
+            <!-- HORÁRIO DE ATENDIMENTO E PAGAMENTO -->
+            <div class="info-lado-a-lado">
+
+                <div class="horario-funcionamento">
+
+                    <h3>Horário de atendimento</h3>
+
+                    <p>
+                        Segunda a sexta-feira
+                    </p>
+
+                    <p>
+                        Das 09h às 18h
+                    </p>
+
+                    <p>
+                        Pedidos imediatos têm previsão de entrega de 1 hora.
+                    </p>
+
+                </div>
+
+
+                <div class="informacoes-encomenda">
+
+                    <h3>Pagamento das encomendas</h3>
+
+                    <p>
+                        Encomendas só são fechadas com sinal de 50% antes.
+                    </p>
+
+                    <p>
+                        Os outros 50% são pagos depois, na entrega.
+                    </p>
+
+                    <p>
+                        Pagamento integrado via Pix ou cartão direto no site.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ===================================== -->
+    <!-- CHAT FLUTUANTE (SÓ APARECE O BOTÃO ATÉ O CLIENTE CLICAR) -->
+    <!-- ===================================== -->
+
+    <div class="widget-chat-cliente" id="widget-chat-cliente">
+
+        <button
+            type="button"
+            class="botao-abrir-chat"
+            id="btn-abrir-chat"
+            aria-expanded="false"
+            aria-controls="janela-chat-cliente"
+        >
+            💬 Chat com a doceria
+        </button>
+
+        <div
+            class="janela-chat-cliente"
+            id="janela-chat-cliente"
+            hidden
+        >
+
+            <div class="chat-cabecalho">
+                <div>
+                    <strong>Hamorym Doceria</strong>
+                    <small>Atendimento direto</small>
+                </div>
+                <div class="chat-acoes-cabecalho">
+                    <button
+                        type="button"
+                        class="btn-encerrar-chat"
+                        id="btn-encerrar-chat"
+                        title="Apagar conversa e começar de novo"
+                    >
+                        Apagar
+                    </button>
+                    <button
+                        type="button"
+                        class="btn-fechar-chat"
+                        id="btn-fechar-chat"
+                        aria-label="Fechar chat"
+                    >
+                        ✕
+                    </button>
+                </div>
+            </div>
+
+            <div class="chat-mensagens" id="chat-mensagens" aria-live="polite">
+                <div class="mensagem-chat mensagem-loja">
+                    Olá! Aqui é a Hamorym. Se precisar, envie uma mensagem e/ou compartilhe sua localização aqui para a entrega.
+                </div>
+            </div>
+
+            <!-- PERGUNTAS PRONTAS / RÁPIDAS -->
+            <div class="chat-perguntas-prontas" id="chat-perguntas-prontas">
+                <button type="button" class="btn-pergunta-rapida" data-pergunta="O meu pedido está atrasado">
+                    O meu pedido está atrasado
+                </button>
+                <button type="button" class="btn-pergunta-rapida" data-pergunta="Quero cancelar meu pedido">
+                    Quero cancelar meu pedido
+                </button>
+                <button type="button" class="btn-pergunta-rapida" data-pergunta="Quero agendar uma entrega">
+                    Quero agendar uma entrega
+                </button>
+                <button type="button" class="btn-pergunta-rapida" data-pergunta="Não fui notificada da minha entrega">
+                    Não fui notificada da minha entrega
+                </button>
+                <button type="button" class="btn-pergunta-rapida" data-pergunta="Minha localização não está funcionando">
+                    Minha localização não está funcionando
+                </button>
+                <button type="button" class="btn-pergunta-rapida" data-pergunta="Como funciona">
+                    Como funciona
+                </button>
+            </div>
+
+            <div class="chat-ferramentas">
+                <button
+                    type="button"
+                    class="btn-enviar-localizacao"
+                    id="btn-enviar-localizacao"
+                >
+                    📍 Compartilhar minha localização
+                </button>
+            </div>
+
+            <form class="chat-formulario" id="form-chat-cliente">
+                <input
+                    type="text"
+                    id="input-mensagem-chat"
+                    placeholder="Digite sua mensagem..."
+                    autocomplete="off"
+                    required
+                >
+                <button type="submit" class="btn-enviar-mensagem-chat">
+                    Enviar
+                </button>
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- ===================================== -->
+    <!-- PAINEL DE EDIÇÃO DA LOJA (PROTEGIDO POR SENHA) -->
+    <!-- ===================================== -->
+
+    <div class="modal-admin-loja" id="modal-admin-loja" hidden>
+        <div class="modal-admin-conteudo">
+            <div class="modal-admin-topo">
+                <h3>Gestão da Doceria</h3>
+                <button type="button" class="btn-fechar-admin" id="btn-fechar-admin" aria-label="Fechar painel">✕</button>
+            </div>
+
+            <!-- TELA DE SENHA -->
+            <div id="admin-tela-login">
+                <p>Digite sua senha para editar disponibilidade e novidades:</p>
+                <input type="password" id="input-senha-admin" placeholder="Senha">
+                <button type="button" class="botao botao-pequeno" id="btn-entrar-admin">Entrar</button>
+                <p class="erro-admin" id="erro-senha-admin" hidden>Senha incorreta.</p>
+            </div>
+
+            <!-- TELA DE EDIÇÃO -->
+            <div id="admin-tela-edicao" hidden>
+                <h4>1. Disponibilidade dos produtos e sabores</h4>
+                <div class="lista-edicao-disponibilidade" id="lista-edicao-disponibilidade"></div>
+
+                <h4>2. Aba de Novidades (Datas Especiais)</h4>
+                <div class="campo-formulario">
+                    <label class="opcao-checkbox">
+                        <input type="checkbox" id="admin-novidade-ativa">
+                        <span>Exibir novidade especial no site</span>
+                    </label>
+                </div>
+                <div class="campo-formulario">
+                    <label for="admin-novidade-data">Data / Celebração (ex.: Páscoa, Natal, Ano Novo)</label>
+                    <input type="text" id="admin-novidade-data" placeholder="Ex.: Especial de Páscoa">
+                </div>
+                <div class="campo-formulario">
+                    <label for="admin-novidade-titulo">Sabor ou produto especial</label>
+                    <input type="text" id="admin-novidade-titulo" placeholder="Ex.: Barra Gigante Trufada de Páscoa">
+                </div>
+                <div class="campo-formulario">
+                    <label for="admin-novidade-descricao">Descrição</label>
+                    <textarea id="admin-novidade-descricao" rows="2" placeholder="Detalhes da novidade..."></textarea>
+                </div>
+                <div class="campo-formulario">
+                    <label for="admin-novidade-foto">Foto da novidade (opcional)</label>
+                    <input type="file" id="admin-novidade-foto" accept="image/*">
+                </div>
+
+                <h4>3. Alterar senha de acesso (opcional)</h4>
+                <div class="campo-formulario">
+                    <input type="password" id="admin-nova-senha" placeholder="Nova senha (deixe em branco para manter)">
+                </div>
+
+                <button type="button" class="botao botao-pequeno" id="btn-salvar-admin">Salvar alterações</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- RODAPÉ -->
+    <footer class="rodape" id="rodape">
+
+        <div class="rodape-marca">
+
+            <img
+                src="assets/logo-hamorym.png"
+                alt="Logo Hamorym"
+            >
+
+            <h3>Hamorym</h3>
+
+            <p>
+                Doces que fazem a vida mais doce.
+            </p>
+
+        </div>
+
+
+        <!-- REDES SOCIAIS -->
+        <div class="redes-sociais">
+
+            <a
+                href="https://www.instagram.com/hamorym.doceria/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Instagram
+            </a>
+
+            <a
+                href="https://wa.me/5561984185218"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                WhatsApp
+            </a>
+
+        </div>
+
+
+        <p class="frase-final">
+            Feito à mão com amor e carinho.
+        </p>
+
+        <!-- BOTÃO SUTIL NO CANTO INFERIOR PARA EDIÇÃO PROTEGIDA POR SENHA -->
+        <button
+            type="button"
+            class="gatilho-sutil-edicao"
+            id="btn-gatilho-admin"
+            aria-label="Acesso restrito"
+            title=""
+        >
+            ✿
+        </button>
+
+    </footer>
+
+
+    <!-- SUPABASE SDK -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
