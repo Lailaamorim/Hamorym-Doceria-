@@ -10,7 +10,7 @@ Este repositório contém o projeto **Hamorym - Doceria**, uma aplicação web d
 ## 🚀 Acesse o Projeto
 
 <p align="center">
-  <em>O link de acesso será disponibilizado após a publicação da aplicação.</em>
+  <a href="http://lailaamorim.github.io/Hamorym-Doceria-/">
 </p>
 
 ---
