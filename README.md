@@ -11,8 +11,9 @@ Este repositório contém o projeto **Hamorym - Doceria**, uma aplicação web d
 
 <p align="center">
   <a href="http://lailaamorim.github.io/Hamorym-Doceria-/">
+    <img src="https://img.shields.io/badge/🔗_Abrir_Projeto-111111?style=for-the-badge">
+  </a>
 </p>
-
 ---
 
 ## 🎯 Objetivo
